@@ -1,0 +1,2 @@
+
+You can create code constructs using statement completion. Start typing a method declaration or a statement, and press ⇧⌘⏎ after the opening parenthesis. The braces are created, with the caret placed inside:
