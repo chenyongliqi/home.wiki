@@ -1,0 +1,1 @@
+find *.java -exec sh -c "iconv -f GBK -t UTF8 {} > {}.java" \;
