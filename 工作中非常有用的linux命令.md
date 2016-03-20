@@ -11,3 +11,5 @@ pgm recseserver 'grep hot_comment_recommend_time_used_long logs/recse/solutions-
 ```sh
 grep "^$(date -d -18hour +'%Y-%m-%d %H')" solutions-error.log|grep 930
 ```
+#### 4. 统计 TR 耗时
+pgm -b recproxyserver 'grep  getRecommend logs/tracelog/rpc-server-digest.log.2016-03-19'|awk -F ',' '{print $13}'|awk -F 'm' '{if($1>3000)print $1}'|grep -c "^[1-9]"
